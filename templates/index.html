@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Smart Market Insights — Delivered to Telegram</h1>
+  <p>
+    Earn India AI Bot provides AI-powered screeners, dashboards and signals.  
+    Start your journey with a <span class="free-badge">15-day full premium trial</span>.
+  </p>
+
+  <div class="hero-buttons">
+    <a href="https://t.me/YourBotUserName" class="btn-primary">Open in Telegram</a>
+    <a href="/pricing" class="btn-secondary">View Plans</a>
+  </div>
+</section>
+
+<!-- Index Placeholder Section -->
+<section class="index-card card">
+  {% for name, info in prices.items() %}
+  <div class="card-row">
+    <strong>{{ name }}</strong>
+    <span class="muted">— Live in bot</span>
+  </div>
+  {% endfor %}
+</section>
+
+<!-- Premium Features -->
+<section class="premium card">
+  <h3>Premium Features</h3>
+  <p>Screener • Cup & Handle • Signal Center • Market Dashboard</p>
+</section>
+
+<!-- What We Offer -->
+<section>
+  <h2>What We Offer</h2>
+
+  <div class="offer-item">
+    <h3>Live Market Dashboard</h3>
+    <p>Track NIFTY50, BANKNIFTY, SENSEX and BANKEX insights inside Telegram.</p>
+  </div>
+
+  <div class="offer-item">
+    <h3>AI Screeners</h3>
+    <p>Daily scans across NIFTY 500 with AI pattern recognition.</p>
+  </div>
+
+  <div class="offer-item">
+    <h3>Signals & Alerts</h3>
+    <p>Entry, Stop Loss, Target — AI-backed signals for research & learning.</p>
+  </div>
+
+  <div class="offer-item">
+    <h3>Support System</h3>
+    <p>Raise support tickets directly inside Telegram.</p>
+  </div>
+</section>
+
+<!-- Disclaimers -->
+<section class="card" style="margin-top:20px;">
+  <h3>Important Disclaimer</h3>
+  <p class="muted">
+    Earn India AI Bot is <strong>not a SEBI-registered advisor</strong>.  
+    No buy/sell recommendations are given. All insights are AI-generated for  
+    <strong>educational and informational purposes only</strong>.  
+    Trading involves risk; users are responsible for their own decisions.
+  </p>
+
+  <h3 style="margin-top:15px;">Refund Policy</h3>
+  <p class="muted">
+    Every user receives a <strong>15-day full premium trial</strong>.  
+    After purchasing any plan, <strong>no refunds will be provided</strong> under any circumstances.
+    Digital services cannot be reversed once activated.
+  </p>
+</section>
+
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Last webhook payload (demo)</h2>
+{% if not payload %}
+  <p>No webhook received yet.</p>
+{% else %}
+  <pre>{{ payload|tojson(indent=2) }}</pre>
+{% endif %}
+{% endblock %}

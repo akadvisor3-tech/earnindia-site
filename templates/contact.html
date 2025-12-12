@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+  <h2>Contact</h2>
+
+  {% if submitted %}
+    <div class="notice">
+      <strong>Thanks {{ name }}!</strong>
+      <p>We received your message and will reply to the email you provided.</p>
+    </div>
+  {% else %}
+    <p>If you have questions, feature requests or need help with payment, write to us below.</p>
+    <form method="post" action="{{ url_for('contact') }}">
+      <label>
+        Name
+        <input name="name" required>
+      </label>
+
+      <label>
+        Email
+        <input name="email" type="email" required>
+      </label>
+
+      <label>
+        Message
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+
+      <div class="form-actions">
+        <button class="btn primary" type="submit">Send Message</button>
+      </div>
+    </form>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Earn India AI Bot</title>
+
+  <!-- Link to site stylesheet -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  <!-- small fav fallback -->
+  <link rel="icon" href="{{ url_for('static', filename='favicon.png') }}" type="image/png">
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-icon">🤖</span>
+        <span class="brand-text">
+          <strong>Earn India</strong><span class="brand-sub">AI Bot</span>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/pricing" class="nav-link">Pricing</a>
+        <a href="/contact" class="nav-link">Contact</a>
+        <a href="/terms" class="nav-link">Terms</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn-ghost" href="https://t.me/Earn_INDIA_AI_BOT" target="_blank" rel="noopener">Open in Telegram</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page content -->
+  <main class="container page-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="muted small">Earn India AI Bot is not a SEBI-registered advisor. All insights are educational only.</p>
+        <p class="muted small">No refunds after purchase. 15-day free trial provided.</p>
+      </div>
+      <div class="footer-right muted small">© 2025 Earn India AI Bot</div>
+    </div>
+  </footer>
+
+</body>
+</html>
